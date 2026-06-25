@@ -1,0 +1,170 @@
+/* ============================================================
+   DestinationCard Component Styles
+   ============================================================ */
+
+/* ── Grid variant (Destinations page) ── */
+.dest-card--grid {
+  background: var(--color-surface-container-lowest);
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(196, 198, 207, 0.2);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.dest-card--grid:hover {
+  box-shadow: var(--shadow-xl);
+  transform: translateY(-4px);
+}
+
+.dest-card__img-wrap {
+  position: relative;
+  height: 260px;
+  overflow: hidden;
+}
+
+.dest-card__img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.dest-card--grid:hover .dest-card__img-wrap img {
+  transform: scale(1.07);
+}
+
+.dest-card__price-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  padding: 6px 14px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: var(--fs-label-lg);
+  font-weight: 700;
+  color: var(--color-primary);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.dest-card__body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+}
+
+.dest-card__name {
+  font-family: var(--font-display);
+  font-size: var(--fs-headline-md);
+  font-weight: 600;
+  color: var(--color-primary);
+  line-height: var(--lh-headline-md);
+}
+
+.dest-card__desc {
+  font-size: var(--fs-body-md);
+  color: var(--color-on-surface-variant);
+  line-height: var(--lh-body-md);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.dest-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  margin-bottom: 20px;
+}
+
+.dest-card__meta-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--color-on-surface-variant);
+}
+
+.dest-card__meta-icon {
+  font-size: 20px;
+  color: var(--color-secondary);
+}
+
+.dest-card__meta-text {
+  font-size: var(--fs-label-lg);
+  font-weight: var(--fw-label-lg);
+  font-family: var(--font-body);
+}
+
+.dest-card__cta {
+  width: 100%;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* ── Strip variant (Home page) ── */
+.dest-card--strip {
+  position: relative;
+  height: 420px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.dest-card--strip img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dest-card__strip-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, transparent 55%);
+  opacity: 0.65;
+  transition: opacity 0.3s;
+}
+
+.dest-card--strip:hover .dest-card__strip-overlay {
+  opacity: 0.85;
+}
+
+.dest-card__strip-info {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  color: white;
+}
+
+.dest-card__strip-name {
+  font-family: var(--font-display);
+  font-size: var(--fs-headline-md);
+  font-weight: 600;
+  line-height: var(--lh-headline-md);
+  margin-bottom: 4px;
+}
+
+.dest-card__strip-region {
+  font-size: var(--fs-label-sm);
+  opacity: 0.75;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .dest-card__img-wrap {
+    height: 220px;
+  }
+}

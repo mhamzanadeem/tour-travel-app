@@ -1,0 +1,206 @@
+/* ============================================================
+   Packages Page Styles
+   ============================================================ */
+
+/* ── Hero ── */
+.pkg-page-hero {
+  position: relative;
+  padding-top: 80px;
+  padding-bottom: 48px;
+  overflow: hidden;
+}
+
+.pkg-page-hero__bg-icon {
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  opacity: 0.06;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.pkg-page-hero__bg-icon .material-symbols-outlined {
+  font-size: 400px;
+  color: var(--color-primary);
+}
+
+.pkg-page-hero__content {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+}
+
+.pkg-page-hero__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-display-lg);
+  font-weight: 700;
+  color: var(--color-primary);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.pkg-page-hero__sub {
+  font-size: var(--fs-body-lg);
+  color: var(--color-on-surface-variant);
+  line-height: var(--lh-body-lg);
+  max-width: 580px;
+  margin-bottom: 40px;
+}
+
+/* ── Filter Chips ── */
+.pkg-page-hero__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.pkg-chip {
+  padding: 8px 24px;
+  border-radius: var(--radius-full);
+  border: none;
+  font-family: var(--font-body);
+  font-size: var(--fs-label-lg);
+  font-weight: var(--fw-label-lg);
+  cursor: pointer;
+  background: var(--color-surface-container);
+  color: var(--color-on-surface-variant);
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.pkg-chip:hover {
+  background: var(--color-surface-container-high);
+}
+
+.pkg-chip--active {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  box-shadow: 0 4px 12px rgba(0, 32, 69, 0.25);
+}
+
+/* ── Grid ── */
+.pkg-grid-section {
+  padding-top: 16px;
+}
+
+.pkg-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-gutter);
+}
+
+.pkg-empty {
+  text-align: center;
+  color: var(--color-on-surface-variant);
+  font-size: var(--fs-body-lg);
+  padding: 64px 0;
+}
+
+/* ── Newsletter ── */
+.pkg-newsletter {
+  padding-bottom: var(--space-section-gap);
+}
+
+.pkg-newsletter__inner {
+  position: relative;
+  background: var(--color-primary);
+  border-radius: var(--radius-2xl);
+  overflow: hidden;
+  padding: 72px 80px;
+  text-align: center;
+}
+
+.pkg-newsletter__dots {
+  position: absolute;
+  inset: 0;
+  opacity: 0.15;
+  pointer-events: none;
+  background-image: radial-gradient(circle at 2px 2px, white 1px, transparent 0);
+  background-size: 40px 40px;
+}
+
+.pkg-newsletter__content {
+  position: relative;
+  z-index: 1;
+  max-width: 520px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.pkg-newsletter__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-headline-lg);
+  font-weight: 700;
+  color: var(--color-on-primary);
+  line-height: 1.25;
+}
+
+.pkg-newsletter__sub {
+  font-size: var(--fs-body-lg);
+  color: rgba(255, 255, 255, 0.78);
+  line-height: var(--lh-body-lg);
+  margin-bottom: 8px;
+}
+
+.pkg-newsletter__form {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  max-width: 460px;
+  flex-wrap: wrap;
+}
+
+.pkg-newsletter__input {
+  flex: 1;
+  min-width: 200px;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 14px 20px;
+  font-family: var(--font-body);
+  font-size: var(--fs-body-md);
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.pkg-newsletter__input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.pkg-newsletter__input:focus {
+  border-color: var(--color-secondary-fixed);
+}
+
+.pkg-newsletter__btn {
+  padding: 14px 28px;
+  flex-shrink: 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .pkg-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .pkg-page-hero__title {
+    font-size: clamp(32px, 8vw, 56px);
+  }
+
+  .pkg-newsletter__inner {
+    padding: 48px 24px;
+  }
+
+  .pkg-newsletter__form {
+    flex-direction: column;
+  }
+
+  .pkg-newsletter__btn {
+    width: 100%;
+  }
+}

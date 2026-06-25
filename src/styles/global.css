@@ -1,0 +1,197 @@
+/* ============================================================
+   GLOBAL STYLES — HighPeaks Pakistan
+   Design tokens mirrored from original Tailwind config
+   ============================================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* === Color Tokens === */
+  --color-primary:           #002045;
+  --color-primary-container: #1a365d;
+  --color-on-primary:        #ffffff;
+  --color-primary-fixed:     #d6e3ff;
+  --color-primary-fixed-dim: #adc7f7;
+  --color-inverse-primary:   #adc7f7;
+
+  --color-secondary:           #13696a;
+  --color-secondary-container: #a2eded;
+  --color-on-secondary:        #ffffff;
+  --color-secondary-fixed:     #a5eff0;
+  --color-secondary-fixed-dim: #89d3d4;
+
+  --color-tertiary:           #002715;
+  --color-tertiary-container: #003f25;
+  --color-on-tertiary:        #ffffff;
+  --color-tertiary-fixed:     #9ff5c1;
+  --color-tertiary-fixed-dim: #83d8a6;
+  --color-on-tertiary-container: #5caf81;
+
+  --color-surface:                 #faf9fd;
+  --color-surface-dim:             #dad9dd;
+  --color-surface-bright:          #faf9fd;
+  --color-surface-container-lowest:#ffffff;
+  --color-surface-container-low:   #f4f3f7;
+  --color-surface-container:       #efedf1;
+  --color-surface-container-high:  #e9e7eb;
+  --color-surface-container-highest:#e3e2e6;
+  --color-on-surface:              #1a1c1e;
+  --color-on-surface-variant:      #43474e;
+  --color-surface-variant:         #e3e2e6;
+  --color-inverse-surface:         #2f3033;
+  --color-inverse-on-surface:      #f1f0f4;
+
+  --color-background:   #faf9fd;
+  --color-on-background:#1a1c1e;
+
+  --color-outline:         #74777f;
+  --color-outline-variant: #c4c6cf;
+  --color-surface-tint:    #455f88;
+
+  --color-error:           #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error:        #ffffff;
+
+  /* === Typography === */
+  --font-display: 'Montserrat', sans-serif;
+  --font-body:    'Inter', sans-serif;
+
+  --fs-display-lg:  clamp(40px, 5vw, 64px);
+  --lh-display-lg:  1.125;
+  --fs-headline-lg: 32px;
+  --lh-headline-lg: 1.25;
+  --fs-headline-md: 24px;
+  --lh-headline-md: 1.333;
+  --fs-body-lg:     18px;
+  --lh-body-lg:     1.556;
+  --fs-body-md:     16px;
+  --lh-body-md:     1.5;
+  --fs-label-lg:    14px;
+  --lh-label-lg:    1.429;
+  --ls-label-lg:    0.05em;
+  --fw-label-lg:    600;
+  --fs-label-sm:    12px;
+  --lh-label-sm:    1.333;
+
+  /* === Spacing === */
+  --space-unit:        8px;
+  --space-gutter:      24px;
+  --space-section-gap: 120px;
+  --space-margin-desktop: 64px;
+  --space-margin-mobile:  20px;
+  --container-max:     1280px;
+
+  /* === Border Radius === */
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   24px;
+  --radius-2xl:  32px;
+  --radius-full: 9999px;
+
+  /* === Shadows === */
+  --shadow-card:   0 8px 32px rgba(26, 54, 93, 0.08);
+  --shadow-nav:    0 8px 32px rgba(26, 54, 93, 0.08);
+  --shadow-xl:     0 20px 48px rgba(26, 54, 93, 0.16);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--fs-body-md);
+  line-height: var(--lh-body-md);
+  color: var(--color-on-background);
+  background-color: var(--color-background);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Material Symbols */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+  line-height: 1;
+}
+
+/* ============================================================
+   UTILITY CLASSES
+   ============================================================ */
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--space-margin-desktop);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-inline: var(--space-margin-mobile);
+  }
+}
+
+/* Typography helpers */
+.font-display   { font-family: var(--font-display); }
+.font-body      { font-family: var(--font-body); }
+
+/* Common section spacing */
+.section-gap    { padding-block: var(--space-section-gap); }
+.section-gap-sm { padding-block: 64px; }
+
+/* Glass morphism */
+.glass {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* CTA glow effect */
+.cta-glow {
+  box-shadow: inset 0 1px 1px rgba(255,255,255,0.4),
+              0 4px 14px 0 rgba(19, 105, 106, 0.39);
+}
+
+/* Scrollbar hide */
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+.scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Image zoom on hover */
+.img-zoom {
+  overflow: hidden;
+}
+.img-zoom img {
+  transition: transform 0.7s ease;
+}
+.img-zoom:hover img {
+  transform: scale(1.08);
+}
+
+/* Links reset */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Smooth transitions */
+button, a {
+  transition: all 0.2s ease;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

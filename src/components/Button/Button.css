@@ -1,0 +1,38 @@
+/* ============================================================
+   Button Component Styles
+   (base .btn rules live in Navbar.css as global styles)
+   ============================================================ */
+
+.btn--size-md {
+  padding: 12px 24px;
+}
+
+.btn--size-lg {
+  padding: 16px 40px;
+  font-size: var(--fs-label-lg);
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--color-on-primary);
+  border: 1px solid rgba(255,255,255,0.4);
+  padding: 14px 32px;
+}
+
+.btn--outline:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.btn__icon {
+  font-size: 20px;
+  transition: transform 0.2s ease;
+}
+
+.btn:hover .btn__icon {
+  transform: translateX(3px);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
