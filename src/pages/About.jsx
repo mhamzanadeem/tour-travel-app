@@ -145,34 +145,7 @@ function About({ teamMembers, pillars }) {
         </div>
       </section>
 
-      {/* ── Team ── */}
-      <section className="about-team section-gap" style={{ background: 'var(--color-surface)' }}>
-        <div className="container">
-          <div className="about-team__header">
-            <SectionTitle
-              eyebrow="Our People"
-              title="The Souls Behind the Summits"
-            />
-            <button className="about-team__view-all" onClick={() => navigate('/contact')}>
-              View Full Team
-              <span className="material-symbols-outlined">arrow_forward</span>
-            </button>
-          </div>
 
-          <div className="about-team__grid">
-            {teamMembers.map((member) => (
-              <div key={member.id} className="about-team-card img-zoom">
-                <div className="about-team-card__img">
-                  <img src={member.image} alt={member.alt} />
-                  <div className="about-team-card__overlay" />
-                </div>
-                <h5 className="about-team-card__name">{member.name}</h5>
-                <p className="about-team-card__role">{member.role}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
     </main>
   );
 }
