@@ -27,7 +27,7 @@ export const destinations = [
     duration: "6 Days",
     badge: "Karakoram",
     badgeIcon: "landscape",
-    image: "/images/nanga parbat.jpg",
+    image: "/images/nanga-parbat.jpg",
     alt: "Skardu valley and cold desert",
   },
   {
@@ -53,7 +53,7 @@ export const destinations = [
     duration: "5 Days",
     badge: "Kashmir",
     badgeIcon: "nature",
-    image: "/images/neelum.jpg",
+    image: "/images/nanga-parbat.jpg",
     alt: "Neelum Valley lush green forests",
   },
   {
@@ -79,7 +79,7 @@ export const destinations = [
     duration: "3 Days",
     badge: "High Altitude",
     badgeIcon: "stars",
-    image: "/images/nanga parbat.jpg",
+    image: "/images/nanga-parbat.jpg",
     alt: "Deosai Plains high altitude plateau",
   },
 ];
@@ -97,7 +97,7 @@ export const featuredDestinations = [
     id: 2,
     name: "Skardu",
     region: "Gilgit-Baltistan",
-    image: "/images/nanga parbat.jpg",
+    image: "/images/nanga-parbat.jpg",
     alt: "Skardu Valley",
   },
   {

@@ -58,7 +58,7 @@ export const packages = [
     duration: "10 Days",
     groupInfo: "Advanced",
     groupIcon: "hiking",
-    image: "/images/nanga parbat.jpg",
+    image: "/images/nanga-parbat.jpg",
     alt: "Deosai Plains high-peak trek",
     features: [
       { icon: "hiking", label: "Professional trekking gear" },
@@ -117,7 +117,7 @@ export const featuredPackages = [
     duration: "10 Days",
     difficulty: "Adventure",
     difficultyIcon: "ac_unit",
-    image: "/images/nanga parbat.jpg",
+    image: "/images/nanga-parbat.jpg",
     alt: "Deosai plains safari",
   },
   {
